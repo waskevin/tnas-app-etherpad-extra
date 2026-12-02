@@ -1,0 +1,8 @@
+services:
+  etherpad:
+    image: etherpad/etherpad:3.3.22
+    restart: unless-stopped
+    ports:
+      - "9001:9001"
+    volumes:
+      - ./app-data:/opt/etherpad-lite/var
